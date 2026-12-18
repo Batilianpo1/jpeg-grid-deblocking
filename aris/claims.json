@@ -1,0 +1,1747 @@
+[
+ {
+  "id": "rounded-2",
+  "value": "20,psnr,summary,n,64",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-3",
+  "value": "20,psnr,summary,jpeg,28.368",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-4",
+  "value": "20,psnr,summary,center,29.648",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-5",
+  "value": "20,psnr,summary,uniform,29.643",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-6",
+  "value": "20,psnr,summary,fixed_max,29.670",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-7",
+  "value": "20,psnr,summary,fixed_y,1",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-8",
+  "value": "20,psnr,summary,fixed_x,5",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-9",
+  "value": "20,psnr,summary,aligned,30.215",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-10",
+  "value": "20,psnr,summary,oracle,30.215",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-11",
+  "value": "20,psnr,summary,unique_top,64",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-12",
+  "value": "20,psnr,summary,min_margin,0.070",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-13",
+  "value": "20,psnr,summary,median_margin,0.263",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-14",
+  "value": "20,psnr,summary,wins,63",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-15",
+  "value": "20,psnr,summary,ties,1",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-16",
+  "value": "20,psnr,summary,min_gain,0.000",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-17",
+  "value": "20,psnr,summary,max_gain,1.699",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-18",
+  "value": "20,psnr,summary,above1,7",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-19",
+  "value": "20,psnr,summary,aligned_hurts_vs_jpeg,0",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-20",
+  "value": "20,psnr,summary,center_hurts_vs_jpeg,0",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-21",
+  "value": "20,p32,summary,n,64",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-22",
+  "value": "20,p32,summary,jpeg,28.228",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-23",
+  "value": "20,p32,summary,center,29.564",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-24",
+  "value": "20,p32,summary,uniform,29.569",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-25",
+  "value": "20,p32,summary,fixed_max,29.599",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-26",
+  "value": "20,p32,summary,fixed_y,1",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-27",
+  "value": "20,p32,summary,fixed_x,5",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-28",
+  "value": "20,p32,summary,aligned,30.211",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-29",
+  "value": "20,p32,summary,oracle,30.211",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-30",
+  "value": "20,p32,summary,unique_top,64",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-31",
+  "value": "20,p32,summary,min_margin,0.073",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-32",
+  "value": "20,p32,summary,median_margin,0.280",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-33",
+  "value": "20,p32,summary,wins,63",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-34",
+  "value": "20,p32,summary,ties,1",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-35",
+  "value": "20,p32,summary,min_gain,0.000",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-36",
+  "value": "20,p32,summary,max_gain,1.991",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-37",
+  "value": "20,p32,summary,above1,11",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-38",
+  "value": "20,p32,summary,aligned_hurts_vs_jpeg,0",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-39",
+  "value": "20,p32,summary,center_hurts_vs_jpeg,0",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-40",
+  "value": "80,psnr,summary,n,64",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-41",
+  "value": "80,psnr,summary,jpeg,35.178",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-42",
+  "value": "80,psnr,summary,center,36.779",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-43",
+  "value": "80,psnr,summary,uniform,36.777",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-44",
+  "value": "80,psnr,summary,fixed_max,36.790",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-45",
+  "value": "80,psnr,summary,fixed_y,1",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-46",
+  "value": "80,psnr,summary,fixed_x,4",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-47",
+  "value": "80,psnr,summary,aligned,37.204",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-48",
+  "value": "80,psnr,summary,oracle,37.204",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-49",
+  "value": "80,psnr,summary,unique_top,64",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-50",
+  "value": "80,psnr,summary,min_margin,0.066",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-51",
+  "value": "80,psnr,summary,median_margin,0.217",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-52",
+  "value": "80,psnr,summary,wins,63",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-53",
+  "value": "80,psnr,summary,ties,1",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-54",
+  "value": "80,psnr,summary,min_gain,0.000",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-55",
+  "value": "80,psnr,summary,max_gain,0.810",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-56",
+  "value": "80,psnr,summary,above1,0",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-57",
+  "value": "80,psnr,summary,aligned_hurts_vs_jpeg,0",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-58",
+  "value": "80,psnr,summary,center_hurts_vs_jpeg,0",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-59",
+  "value": "80,p32,summary,n,64",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-60",
+  "value": "80,p32,summary,jpeg,35.019",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-61",
+  "value": "80,p32,summary,center,36.666",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-62",
+  "value": "80,p32,summary,uniform,36.678",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-63",
+  "value": "80,p32,summary,fixed_max,36.699",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-64",
+  "value": "80,p32,summary,fixed_y,2",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-65",
+  "value": "80,p32,summary,fixed_x,4",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-66",
+  "value": "80,p32,summary,aligned,37.131",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-67",
+  "value": "80,p32,summary,oracle,37.131",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-68",
+  "value": "80,p32,summary,unique_top,64",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-69",
+  "value": "80,p32,summary,min_margin,0.075",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-70",
+  "value": "80,p32,summary,median_margin,0.219",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-71",
+  "value": "80,p32,summary,wins,63",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-72",
+  "value": "80,p32,summary,ties,1",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-73",
+  "value": "80,p32,summary,min_gain,0.000",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-74",
+  "value": "80,p32,summary,max_gain,0.874",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-75",
+  "value": "80,p32,summary,above1,0",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-76",
+  "value": "80,p32,summary,aligned_hurts_vs_jpeg,0",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-77",
+  "value": "80,p32,summary,center_hurts_vs_jpeg,0",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-78",
+  "value": "20,psnr,gain,mean,0.567",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-79",
+  "value": "20,psnr,gain,lo,0.483",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-80",
+  "value": "20,psnr,gain,hi,0.656",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-81",
+  "value": "20,psnr,gain,median,0.480",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-82",
+  "value": "20,psnr,over_63,mean,0.580",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-83",
+  "value": "20,psnr,over_63,lo,0.504",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-84",
+  "value": "20,psnr,over_63,hi,0.661",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-85",
+  "value": "20,psnr,over_63,median,0.519",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-86",
+  "value": "20,psnr,over_all,mean,0.571",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-87",
+  "value": "20,psnr,over_all,lo,0.496",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-88",
+  "value": "20,psnr,over_all,hi,0.650",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-89",
+  "value": "20,psnr,over_all,median,0.511",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-90",
+  "value": "20,psnr,y_only,mean,0.386",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-91",
+  "value": "20,psnr,y_only,lo,0.330",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-92",
+  "value": "20,psnr,y_only,hi,0.448",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-93",
+  "value": "20,psnr,y_only,median,0.319",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-94",
+  "value": "20,psnr,x_only,mean,0.446",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-95",
+  "value": "20,psnr,x_only,lo,0.381",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-96",
+  "value": "20,psnr,x_only,hi,0.515",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-97",
+  "value": "20,psnr,x_only,median,0.386",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-98",
+  "value": "20,psnr,one_axis,mean,0.416",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-99",
+  "value": "20,psnr,one_axis,lo,0.357",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-100",
+  "value": "20,psnr,one_axis,hi,0.480",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-101",
+  "value": "20,psnr,one_axis,median,0.363",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-102",
+  "value": "20,psnr,two_axes,mean,0.627",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-103",
+  "value": "20,psnr,two_axes,lo,0.546",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-104",
+  "value": "20,psnr,two_axes,hi,0.712",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-105",
+  "value": "20,psnr,two_axes,median,0.560",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-106",
+  "value": "20,psnr,subadditivity,mean,0.206",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-107",
+  "value": "20,psnr,subadditivity,lo,0.166",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-108",
+  "value": "20,psnr,subadditivity,hi,0.249",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-109",
+  "value": "20,psnr,subadditivity,median,0.164",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-110",
+  "value": "20,psnr,over_jpeg,mean,1.847",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-111",
+  "value": "20,psnr,over_jpeg,lo,1.629",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-112",
+  "value": "20,psnr,over_jpeg,hi,2.071",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-113",
+  "value": "20,psnr,over_jpeg,median,1.628",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-114",
+  "value": "20,psnr,gain_raw,mean,0.567",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-115",
+  "value": "20,psnr,gain_raw,lo,0.483",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-116",
+  "value": "20,psnr,gain_raw,hi,0.656",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-117",
+  "value": "20,psnr,gain_raw,median,0.480",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-118",
+  "value": "20,psnr,gain_clip,mean,0.567",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-119",
+  "value": "20,psnr,gain_clip,lo,0.483",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-120",
+  "value": "20,psnr,gain_clip,hi,0.656",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-121",
+  "value": "20,psnr,gain_clip,median,0.480",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-122",
+  "value": "20,psnr,gain_dct,mean,0.567",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-123",
+  "value": "20,psnr,gain_dct,lo,0.483",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-124",
+  "value": "20,psnr,gain_dct,hi,0.656",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-125",
+  "value": "20,psnr,gain_dct,median,0.480",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-126",
+  "value": "20,p32,gain,mean,0.646",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-127",
+  "value": "20,p32,gain,lo,0.546",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-128",
+  "value": "20,p32,gain,hi,0.749",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-129",
+  "value": "20,p32,gain,median,0.526",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-130",
+  "value": "20,p32,over_63,mean,0.652",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-131",
+  "value": "20,p32,over_63,lo,0.562",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-132",
+  "value": "20,p32,over_63,hi,0.744",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-133",
+  "value": "20,p32,over_63,median,0.562",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-134",
+  "value": "20,p32,over_all,mean,0.642",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-135",
+  "value": "20,p32,over_all,lo,0.553",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-136",
+  "value": "20,p32,over_all,hi,0.733",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-137",
+  "value": "20,p32,over_all,median,0.554",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-138",
+  "value": "20,p32,y_only,mean,0.436",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-139",
+  "value": "20,p32,y_only,lo,0.372",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-140",
+  "value": "20,p32,y_only,hi,0.504",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-141",
+  "value": "20,p32,y_only,median,0.371",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-142",
+  "value": "20,p32,x_only,mean,0.510",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-143",
+  "value": "20,p32,x_only,lo,0.428",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-144",
+  "value": "20,p32,x_only,hi,0.595",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-145",
+  "value": "20,p32,x_only,median,0.405",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-146",
+  "value": "20,p32,one_axis,mean,0.473",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-147",
+  "value": "20,p32,one_axis,lo,0.402",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-148",
+  "value": "20,p32,one_axis,hi,0.548",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-149",
+  "value": "20,p32,one_axis,median,0.396",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-150",
+  "value": "20,p32,two_axes,mean,0.703",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-151",
+  "value": "20,p32,two_axes,lo,0.608",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-152",
+  "value": "20,p32,two_axes,hi,0.801",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-153",
+  "value": "20,p32,two_axes,median,0.616",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-154",
+  "value": "20,p32,subadditivity,mean,0.243",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-155",
+  "value": "20,p32,subadditivity,lo,0.193",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-156",
+  "value": "20,p32,subadditivity,hi,0.297",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-157",
+  "value": "20,p32,subadditivity,median,0.166",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-158",
+  "value": "20,p32,over_jpeg,mean,1.982",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-159",
+  "value": "20,p32,over_jpeg,lo,1.736",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-160",
+  "value": "20,p32,over_jpeg,hi,2.237",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-161",
+  "value": "20,p32,over_jpeg,median,1.830",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-162",
+  "value": "20,p32,gain_raw,mean,0.646",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-163",
+  "value": "20,p32,gain_raw,lo,0.546",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-164",
+  "value": "20,p32,gain_raw,hi,0.749",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-165",
+  "value": "20,p32,gain_raw,median,0.526",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-166",
+  "value": "20,p32,gain_clip,mean,0.646",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-167",
+  "value": "20,p32,gain_clip,lo,0.546",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-168",
+  "value": "20,p32,gain_clip,hi,0.749",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-169",
+  "value": "20,p32,gain_clip,median,0.526",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-170",
+  "value": "20,p32,gain_dct,mean,0.646",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-171",
+  "value": "20,p32,gain_dct,lo,0.546",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-172",
+  "value": "20,p32,gain_dct,hi,0.749",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-173",
+  "value": "20,p32,gain_dct,median,0.526",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-174",
+  "value": "80,psnr,gain,mean,0.426",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-175",
+  "value": "80,psnr,gain,lo,0.388",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-176",
+  "value": "80,psnr,gain,hi,0.464",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-177",
+  "value": "80,psnr,gain,median,0.403",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-178",
+  "value": "80,psnr,over_63,mean,0.434",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-179",
+  "value": "80,psnr,over_63,lo,0.409",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-180",
+  "value": "80,psnr,over_63,hi,0.461",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-181",
+  "value": "80,psnr,over_63,median,0.425",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-182",
+  "value": "80,psnr,over_all,mean,0.427",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-183",
+  "value": "80,psnr,over_all,lo,0.403",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-184",
+  "value": "80,psnr,over_all,hi,0.454",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-185",
+  "value": "80,psnr,over_all,median,0.418",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-186",
+  "value": "80,psnr,y_only,mean,0.271",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-187",
+  "value": "80,psnr,y_only,lo,0.256",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-188",
+  "value": "80,psnr,y_only,hi,0.287",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-189",
+  "value": "80,psnr,y_only,median,0.263",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-190",
+  "value": "80,psnr,x_only,mean,0.295",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-191",
+  "value": "80,psnr,x_only,lo,0.277",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-192",
+  "value": "80,psnr,x_only,hi,0.313",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-193",
+  "value": "80,psnr,x_only,median,0.288",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-194",
+  "value": "80,psnr,one_axis,mean,0.283",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-195",
+  "value": "80,psnr,one_axis,lo,0.267",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-196",
+  "value": "80,psnr,one_axis,hi,0.300",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-197",
+  "value": "80,psnr,one_axis,median,0.284",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-198",
+  "value": "80,psnr,two_axes,mean,0.477",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-199",
+  "value": "80,psnr,two_axes,lo,0.450",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-200",
+  "value": "80,psnr,two_axes,hi,0.507",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-201",
+  "value": "80,psnr,two_axes,median,0.465",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-202",
+  "value": "80,psnr,subadditivity,mean,0.089",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-203",
+  "value": "80,psnr,subadditivity,lo,0.083",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-204",
+  "value": "80,psnr,subadditivity,hi,0.094",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-205",
+  "value": "80,psnr,subadditivity,median,0.089",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-206",
+  "value": "80,psnr,over_jpeg,mean,2.026",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-207",
+  "value": "80,psnr,over_jpeg,lo,1.892",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-208",
+  "value": "80,psnr,over_jpeg,hi,2.170",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-209",
+  "value": "80,psnr,over_jpeg,median,1.873",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-210",
+  "value": "80,psnr,gain_raw,mean,0.227",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-211",
+  "value": "80,psnr,gain_raw,lo,0.171",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-212",
+  "value": "80,psnr,gain_raw,hi,0.285",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-213",
+  "value": "80,psnr,gain_raw,median,0.232",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-214",
+  "value": "80,psnr,gain_clip,mean,0.407",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-215",
+  "value": "80,psnr,gain_clip,lo,0.362",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-216",
+  "value": "80,psnr,gain_clip,hi,0.452",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-217",
+  "value": "80,psnr,gain_clip,median,0.403",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-218",
+  "value": "80,psnr,gain_dct,mean,0.426",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-219",
+  "value": "80,psnr,gain_dct,lo,0.388",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-220",
+  "value": "80,psnr,gain_dct,hi,0.464",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-221",
+  "value": "80,psnr,gain_dct,median,0.403",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-222",
+  "value": "80,p32,gain,mean,0.465",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-223",
+  "value": "80,p32,gain,lo,0.422",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-224",
+  "value": "80,p32,gain,hi,0.508",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-225",
+  "value": "80,p32,gain,median,0.445",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-226",
+  "value": "80,p32,over_63,mean,0.460",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-227",
+  "value": "80,p32,over_63,lo,0.432",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-228",
+  "value": "80,p32,over_63,hi,0.490",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-229",
+  "value": "80,p32,over_63,median,0.435",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-230",
+  "value": "80,p32,over_all,mean,0.453",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-231",
+  "value": "80,p32,over_all,lo,0.425",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-232",
+  "value": "80,p32,over_all,hi,0.483",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-233",
+  "value": "80,p32,over_all,median,0.428",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-234",
+  "value": "80,p32,y_only,mean,0.288",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-235",
+  "value": "80,p32,y_only,lo,0.271",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-236",
+  "value": "80,p32,y_only,hi,0.306",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-237",
+  "value": "80,p32,y_only,median,0.276",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-238",
+  "value": "80,p32,x_only,mean,0.313",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-239",
+  "value": "80,p32,x_only,lo,0.293",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-240",
+  "value": "80,p32,x_only,hi,0.334",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-241",
+  "value": "80,p32,x_only,median,0.304",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-242",
+  "value": "80,p32,one_axis,mean,0.301",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-243",
+  "value": "80,p32,one_axis,lo,0.282",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-244",
+  "value": "80,p32,one_axis,hi,0.320",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-245",
+  "value": "80,p32,one_axis,median,0.294",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-246",
+  "value": "80,p32,two_axes,mean,0.506",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-247",
+  "value": "80,p32,two_axes,lo,0.474",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-248",
+  "value": "80,p32,two_axes,hi,0.539",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-249",
+  "value": "80,p32,two_axes,median,0.478",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-250",
+  "value": "80,p32,subadditivity,mean,0.095",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-251",
+  "value": "80,p32,subadditivity,lo,0.088",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-252",
+  "value": "80,p32,subadditivity,hi,0.102",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-253",
+  "value": "80,p32,subadditivity,median,0.093",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-254",
+  "value": "80,p32,over_jpeg,mean,2.112",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-255",
+  "value": "80,p32,over_jpeg,lo,1.954",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-256",
+  "value": "80,p32,over_jpeg,hi,2.279",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-257",
+  "value": "80,p32,over_jpeg,median,1.972",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-258",
+  "value": "80,p32,gain_raw,mean,0.249",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-259",
+  "value": "80,p32,gain_raw,lo,0.189",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-260",
+  "value": "80,p32,gain_raw,hi,0.311",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-261",
+  "value": "80,p32,gain_raw,median,0.240",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-262",
+  "value": "80,p32,gain_clip,mean,0.444",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-263",
+  "value": "80,p32,gain_clip,lo,0.394",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-264",
+  "value": "80,p32,gain_clip,hi,0.495",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-265",
+  "value": "80,p32,gain_clip,median,0.445",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-266",
+  "value": "80,p32,gain_dct,mean,0.465",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-267",
+  "value": "80,p32,gain_dct,lo,0.422",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-268",
+  "value": "80,p32,gain_dct,hi,0.508",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-269",
+  "value": "80,p32,gain_dct,median,0.445",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-270",
+  "value": "20-80,psnr,gain_difference,mean,0.141",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-271",
+  "value": "20-80,psnr,gain_difference,lo,0.082",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-272",
+  "value": "20-80,psnr,gain_difference,hi,0.204",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "rounded-273",
+  "value": "20-80,psnr,gain_difference,median,0.057",
+  "source": "analysis/rounded.csv"
+ },
+ {
+  "id": "detectors-2",
+  "value": "development,classic5,10,320,320,320,320",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-3",
+  "value": "development,classic5,20,320,320,320,320",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-4",
+  "value": "development,classic5,40,320,320,320,320",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-5",
+  "value": "development,classic5,80,320,159,307,320",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-6",
+  "value": "development,classic5,90,320,76,179,320",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-7",
+  "value": "development,classic5,95,320,0,0,320",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-8",
+  "value": "main,bsd68,10,272,272,272,272",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-9",
+  "value": "main,bsd68,20,272,270,272,272",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-10",
+  "value": "main,bsd68,40,272,264,272,272",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-11",
+  "value": "main,bsd68,80,272,105,236,272",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-12",
+  "value": "main,bsd68,95,272,6,53,272",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-13",
+  "value": "main,live1,10,116,116,116,116",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-14",
+  "value": "main,live1,20,116,116,116,116",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-15",
+  "value": "main,live1,40,116,113,115,116",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-16",
+  "value": "main,live1,80,116,71,111,116",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-17",
+  "value": "main,live1,95,116,8,37,116",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-18",
+  "value": "control,bsd68,10,68,68,68,68",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-19",
+  "value": "control,bsd68,20,68,68,68,68",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-20",
+  "value": "control,bsd68,40,68,66,67,68",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-21",
+  "value": "control,bsd68,80,68,30,62,68",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-22",
+  "value": "control,bsd68,95,68,3,18,68",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-23",
+  "value": "control,live1,10,29,29,29,29",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-24",
+  "value": "control,live1,20,29,29,29,29",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-25",
+  "value": "control,live1,40,29,27,29,29",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-26",
+  "value": "control,live1,80,29,18,26,29",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-27",
+  "value": "control,live1,95,29,2,10,29",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-28",
+  "value": "sweep,bsd68,20,64,64,64,64",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "detectors-29",
+  "value": "sweep,bsd68,80,64,28,59,64",
+  "source": "analysis/detectors.csv"
+ },
+ {
+  "id": "pilots-2",
+  "value": "dr,31.59136164098707,32.33854576355766,0.7471841225705887,31.591004932914494,32.3380327269118,0.0014644024763796892",
+  "source": "analysis/pilots.csv"
+ },
+ {
+  "id": "pilots-3",
+  "value": "fb,32.31235830565526,32.32949305435683,0.017134748701572278,32.31230203288088,32.329039747733425,0.0012422044914615071",
+  "source": "analysis/pilots.csv"
+ },
+ {
+  "id": "pilots-4",
+  "value": "fb_fixed,32.3207720620968,32.335569374568536,0.01479731247173106,32.32051215930365,32.3352394362896,0.0012862306717948968",
+  "source": "analysis/pilots.csv"
+ },
+ {
+  "id": "pilots-5",
+  "value": "double,32.24391089192829,32.27346052706541,0.02954963513711988,32.24336603670514,32.273130537161045,0.0013829907238189776",
+  "source": "analysis/pilots.csv"
+ },
+ {
+  "id": "pilots-6",
+  "value": "dn,31.606444651348152,31.604399620969424,-0.002045030378732804,31.606101129312275,31.60420086281372,0.0008434680232127789",
+  "source": "analysis/pilots.csv"
+ },
+ {
+  "id": "structure-2",
+  "value": "20,psnr,L1,9,0.5246817142270732,0.09826468289189015",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-3",
+  "value": "20,psnr,L2_squared,15,0.6906780822012507,0.07927030751576959",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-4",
+  "value": "20,psnr,count,3,0.622348991855964,0.0875891920092529",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-5",
+  "value": "20,psnr,axes,4,0.631282543946557,0.08654700535043451",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-6",
+  "value": "20,psnr,all,64,0.7023507887176412,0.07776023491649978",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-7",
+  "value": "20,p32,L1,9,0.5006348672995946,0.11509781361826046",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-8",
+  "value": "20,p32,L2_squared,15,0.6485315707014359,0.09656086033594627",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-9",
+  "value": "20,p32,count,3,0.5814841045786691,0.1053692636216656",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-10",
+  "value": "20,p32,axes,4,0.5912135623425117,0.10413727416900118",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-11",
+  "value": "20,p32,all,64,0.6615779576855012,0.09475176035869891",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-12",
+  "value": "80,psnr,L1,9,0.576414929860519,0.06888529389828887",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-13",
+  "value": "80,psnr,L2_squared,15,0.8459832821298326,0.04153747812688933",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-14",
+  "value": "80,psnr,count,3,0.8314648562524196,0.04345116562540884",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-15",
+  "value": "80,psnr,axes,4,0.834108709409222,0.04310900374849041",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-16",
+  "value": "80,psnr,all,64,0.8867719620739154,0.035615019324096116",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-17",
+  "value": "80,p32,L1,9,0.544108157419321,0.07756403140189097",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-18",
+  "value": "80,p32,L2_squared,15,0.8006330160355664,0.0512927616252114",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-19",
+  "value": "80,p32,count,3,0.7889457208893653,0.0527747936390747",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-20",
+  "value": "80,p32,axes,4,0.7913374447457837,0.05247491255718323",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "structure-21",
+  "value": "80,p32,all,64,0.8402012896134883,0.045921503417636116",
+  "source": "analysis/structure.csv"
+ },
+ {
+  "id": "selection-2",
+  "value": "20,psnr,raw,64,30.214614242534445,0.5669640198357796,0.0,0,1,63,0.0",
+  "source": "analysis/selection.csv"
+ },
+ {
+  "id": "selection-3",
+  "value": "20,psnr,clip,64,30.214614242534445,0.5669640198357796,0.0,0,1,63,0.0",
+  "source": "analysis/selection.csv"
+ },
+ {
+  "id": "selection-4",
+  "value": "20,psnr,dct,64,30.214614242534445,0.5669640198357796,0.0,0,1,63,0.0",
+  "source": "analysis/selection.csv"
+ },
+ {
+  "id": "selection-5",
+  "value": "20,p32,raw,64,30.210506558250145,0.6460070497221715,0.0,0,1,63,0.0",
+  "source": "analysis/selection.csv"
+ },
+ {
+  "id": "selection-6",
+  "value": "20,p32,clip,64,30.210506558250145,0.6460070497221715,0.0,0,1,63,0.0",
+  "source": "analysis/selection.csv"
+ },
+ {
+  "id": "selection-7",
+  "value": "20,p32,dct,64,30.210506558250145,0.6460070497221715,0.0,0,1,63,0.0",
+  "source": "analysis/selection.csv"
+ },
+ {
+  "id": "selection-8",
+  "value": "80,psnr,raw,28,37.00572467797841,0.22713067947554005,0.1985662644806805,13,2,49,0.5733554606340974",
+  "source": "analysis/selection.csv"
+ },
+ {
+  "id": "selection-9",
+  "value": "80,psnr,clip,59,37.18586815033521,0.4072741518323505,0.018422792123870046,2,1,61,0.3497143057611254",
+  "source": "analysis/selection.csv"
+ },
+ {
+  "id": "selection-10",
+  "value": "80,psnr,dct,64,37.20429094245908,0.42569694395622054,0.0,0,1,63,0.0",
+  "source": "analysis/selection.csv"
+ },
+ {
+  "id": "selection-11",
+  "value": "80,p32,raw,28,36.91542654511785,0.2492980625370736,0.21529593483511528,12,2,50,0.6515252034152255",
+  "source": "analysis/selection.csv"
+ },
+ {
+  "id": "selection-12",
+  "value": "80,p32,clip,59,37.11016999467239,0.4440415120916139,0.02055248528057496,2,1,61,0.3980535561740197",
+  "source": "analysis/selection.csv"
+ },
+ {
+  "id": "selection-13",
+  "value": "80,p32,dct,64,37.130722479952965,0.46459399737218887,0.0,0,1,63,0.0",
+  "source": "analysis/selection.csv"
+ },
+ {
+  "id": "axis_cases-2",
+  "value": "20,raw,0,64,63,1,0,0.5669640198357796",
+  "source": "analysis/axis_cases.csv"
+ },
+ {
+  "id": "axis_cases-3",
+  "value": "20,clip,0,64,63,1,0,0.5669640198357796",
+  "source": "analysis/axis_cases.csv"
+ },
+ {
+  "id": "axis_cases-4",
+  "value": "20,dct,0,64,63,1,0,0.5669640198357796",
+  "source": "analysis/axis_cases.csv"
+ },
+ {
+  "id": "axis_cases-5",
+  "value": "80,raw,0,28,28,0,0,0.43988993011157973",
+  "source": "analysis/axis_cases.csv"
+ },
+ {
+  "id": "axis_cases-6",
+  "value": "80,raw,1,25,19,1,5,0.10998551044140072",
+  "source": "analysis/axis_cases.csv"
+ },
+ {
+  "id": "axis_cases-7",
+  "value": "80,raw,2,11,2,1,8,-0.048199301611335184",
+  "source": "analysis/axis_cases.csv"
+ },
+ {
+  "id": "axis_cases-8",
+  "value": "80,clip,0,59,58,1,0,0.4389831885796321",
+  "source": "analysis/axis_cases.csv"
+ },
+ {
+  "id": "axis_cases-9",
+  "value": "80,clip,1,3,3,0,0,0.09556973366520556",
+  "source": "analysis/axis_cases.csv"
+ },
+ {
+  "id": "axis_cases-10",
+  "value": "80,clip,2,2,0,0,2,-0.0605858049617396",
+  "source": "analysis/axis_cases.csv"
+ },
+ {
+  "id": "axis_cases-11",
+  "value": "80,dct,0,64,63,1,0,0.42569694395622054",
+  "source": "analysis/axis_cases.csv"
+ },
+ {
+  "id": "diagnostic-20",
+  "value": "20,-0.025619296538963443,0.7023507887176412,53,-0.025536051369598356,0.6733850894425941,53,48,0.5634864793199735,48,0.0,0,,0",
+  "source": "analysis/diagnostics.csv"
+ },
+ {
+  "id": "diagnostic-80",
+  "value": "80,-0.029739711274042735,0.8867719620739154,63,-0.029555971015351234,0.8653857408953209,64,48,0.4304505111630012,48,0.018422792123870046,5,0.2358117391855366,3",
+  "source": "analysis/diagnostics.csv"
+ }
+]

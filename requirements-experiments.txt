@@ -1,0 +1,5 @@
+-r requirements.txt
+scipy==1.15.3
+opencv-python-headless==4.11.0.86
+scikit-image==0.25.2
+# For the optional model evaluation, install torch 2.7.1 separately for the host.

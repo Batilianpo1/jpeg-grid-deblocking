@@ -1,0 +1,91 @@
+{
+  "run_id": "grid",
+  "executor_model": "codex",
+  "executor_family": "openai",
+  "policy": {
+    "provisional_advances": true
+  },
+  "created": "2026-12-18T02:39:04Z",
+  "updated": "2026-12-18T03:35:20Z",
+  "gates": {},
+  "phases": [
+    {
+      "phase": "discovery",
+      "status": "provisional",
+      "artifact": "aris/IDEA_REPORT.md",
+      "verdict_id": "novelty",
+      "reviewer": "codex",
+      "reviewer_family": "openai",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional",
+      "executor_model": "codex",
+      "executor_family": "openai",
+      "updated": "2026-12-18T02:51:41Z"
+    },
+    {
+      "phase": "protocol",
+      "status": "provisional",
+      "artifact": "aris/EXPERIMENT_PLAN.md",
+      "verdict_id": "codecheck",
+      "reviewer": "codex",
+      "reviewer_family": "openai",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional",
+      "executor_model": "codex",
+      "executor_family": "openai",
+      "updated": "2026-12-18T02:53:54Z"
+    },
+    {
+      "phase": "inference",
+      "status": "provisional",
+      "artifact": "aris/EXPERIMENT_TRACKER.md",
+      "verdict_id": "claimscope",
+      "reviewer": "codex",
+      "reviewer_family": "openai",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional",
+      "executor_model": "codex",
+      "executor_family": "openai",
+      "updated": "2026-12-18T03:35:18Z"
+    },
+    {
+      "phase": "audit",
+      "status": "done",
+      "artifact": "aris/evidence.json",
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "codex",
+      "executor_family": "openai",
+      "updated": "2026-12-18T03:18:24Z"
+    },
+    {
+      "phase": "write",
+      "status": "provisional",
+      "artifact": "aris/WORKFLOW.md",
+      "verdict_id": "papercheck",
+      "reviewer": "codex",
+      "reviewer_family": "openai",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional",
+      "executor_model": "codex",
+      "executor_family": "openai",
+      "updated": "2026-12-18T03:35:19Z"
+    },
+    {
+      "phase": "verification",
+      "status": "accepted",
+      "artifact": "aris/evidence.json",
+      "verdict_id": "aris-evidence-rows",
+      "reviewer": "deterministic",
+      "reviewer_family": "deterministic",
+      "review_independence": "deterministic",
+      "acceptance_status": "accepted",
+      "executor_model": "codex",
+      "executor_family": "openai",
+      "updated": "2026-12-18T03:35:20Z"
+    }
+  ]
+}
